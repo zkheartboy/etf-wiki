@@ -1,0 +1,211 @@
+{
+  "main": {
+    "id": "7ade37f98d820979",
+    "type": "split",
+    "children": [
+      {
+        "id": "42ff00972781d61d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "da2baa0cd20713d6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "wiki/indexes/index.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "index"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "59461f1a2421f2da",
+    "type": "split",
+    "children": [
+      {
+        "id": "97ed4df46a2c32a5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7355a69c588c8806",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "c4289d94a59436ec",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "1ca46c426c5325b7",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "670c26dba27e3bb2",
+    "type": "split",
+    "children": [
+      {
+        "id": "99ff95b49e8e5164",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f74861471bfa6883",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "wiki/sources/2015-06-15-fenji-a-investment.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "2015-06-15-fenji-a-investment 的反向链接列表"
+            }
+          },
+          {
+            "id": "06543fd4b6a8e61e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "wiki/sources/2015-06-15-fenji-a-investment.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "2015-06-15-fenji-a-investment 的出链列表"
+            }
+          },
+          {
+            "id": "8a31981f2cff036c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "a75a22ed492c4557",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "wiki/sources/2015-06-15-fenji-a-investment.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "2015-06-15-fenji-a-investment 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:新建数据库": false,
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false
+    }
+  },
+  "active": "da2baa0cd20713d6",
+  "lastOpenFiles": [
+    "wiki/indexes/glossaries-index.md",
+    "wiki/indexes/entities-index.md",
+    "wiki/indexes/topics-index.md",
+    "wiki/indexes/syntheses-index.md",
+    "wiki/indexes/sources-index.md",
+    "wiki/indexes/index.md",
+    "wiki/glossaries/investment-terms.md",
+    "wiki/topics/market-sentiment.md",
+    "wiki/topics/insurance-sector.md",
+    "wiki/topics/golden-cross.md",
+    "wiki/topics/foreign-capital.md",
+    "wiki/topics/dividend-investing.md",
+    "wiki/topics/dividend-yield.md",
+    "wiki/topics/commodity.md",
+    "wiki/topics/asset-allocation.md",
+    "wiki/entities/xiao-ming.md",
+    "wiki/entities/warren-buffett.md",
+    "wiki/entities/vanguard.md",
+    "wiki/entities/sse-composite.md",
+    "wiki/entities/star-50.md",
+    "wiki/entities/structured-fund-a.md",
+    "wiki/entities/tech-etf.md",
+    "wiki/topics/small-mid-cap.md",
+    "wiki/topics/swing-trading.md",
+    "wiki/topics/tech-sector.md",
+    "ops/lint/lint-verification-final.md",
+    "ops/lint/lint-latest.json",
+    "ops/lint/lint-report-2026-05-12.json",
+    "ops/lint/lint-checker.py",
+    "wiki-verify-report.json",
+    "wiki-fix-report.json",
+    "ops/lint/lint-final-2026-05-12.json",
+    "ops/lint/lint_checker.py",
+    "ops/lint/sources_list.txt",
+    "wiki-link-fix-stats.json",
+    "ops/analysis"
+  ]
+}

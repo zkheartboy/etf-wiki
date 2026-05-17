@@ -1,0 +1,10 @@
+# 忽略规则
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+*.pyo
+*.tmp
+*.bak
+*.swp
+*~

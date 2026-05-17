@@ -1,0 +1,5516 @@
+{
+  "generated_at": "2026-05-12T19:48:25.274996",
+  "stats": {
+    "total_files": 3015,
+    "total_issues": 518,
+    "by_type": {
+      "source": 2900,
+      "topic": 58,
+      "entity": 41,
+      "synthesis": 7,
+      "glossary": 2,
+      "index": 5,
+      "query": 1,
+      "timeline": 1
+    },
+    "by_status": {
+      "complete": 3015
+    },
+    "issues_breakdown": {
+      "frontmatter_issues": 45,
+      "broken_links": 0,
+      "date_format_issues": 0,
+      "status_issues": 0,
+      "missing_source_basis": 264,
+      "template_issues": 209
+    }
+  },
+  "issues": [
+    {
+      "file": "wiki/sources/2020-06-20-a-股是个聚宝盆.md",
+      "type": "source_basis_todo",
+      "message": "第96行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【01.20-02.02】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-12-28-weibo-2020【12.21-12.27】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-低买高卖-好策略才是真王道.md",
+      "type": "source_basis_todo",
+      "message": "第85行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【02.18-02.24】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-10-13-weibo-2020【09.28-10.11】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-10-13-weibo-2020【09.28-10.11】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【10.07-10.13】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2018【11.26-12.02】-“ETF拯救世界”-微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第35行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-你是美羊羊还是灰太狼.md",
+      "type": "source_basis_todo",
+      "message": "第168行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-09-28-weibo-2020【09.21-09.27】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-09-28-weibo-2020【09.21-09.27】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2018年8月“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2018年8月“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-01-26-weibo-2021【01.18-01.24】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-01-26-weibo-2021【01.18-01.24】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-关于黄金投资.md",
+      "type": "source_basis_todo",
+      "message": "第105行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【04.27-05.03】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【04.27-05.03】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-03-30-weibo-2021【03.22-03.28】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【11.11-11.17】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-01-05-weibo-2020【12.28-01.03】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-01-05-weibo-2020【12.28-01.03】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【03.16-03.22】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【03.16-03.22】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-02-08-weibo-2021【02.01-02.07】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-10-19-weibo-2020【10.12-10.18】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-10-19-weibo-2020【10.12-10.18】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【06.08-06.14】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【06.08-06.14】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【06.17-06.23】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-08-02-weibo-2021【07.26-08.01】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【06.10-06.16】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-再来一个数据-真的蛮拼的.md",
+      "type": "source_basis_todo",
+      "message": "第49行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【09.09-09.15】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【11.04-11.10】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-指数投资并不只是上证或者沪深-300-而是更广阔的世界.md",
+      "type": "source_basis_todo",
+      "message": "第104行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-12-02-weibo-2020【11.23-11.29】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-12-02-weibo-2020【11.23-11.29】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【04.08-04.14】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-我们正在创造历史-图解-201506-估值.md",
+      "type": "source_basis_todo",
+      "message": "第112行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-07-05-weibo-2021【06.28-07.04】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-07-05-weibo-2021【06.28-07.04】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【03.23-03.29】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【03.23-03.29】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-噪音太多.md",
+      "type": "source_basis_todo",
+      "message": "第107行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-04-19-weibo-2021【04.12-04.18】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-07-28-weibo-2021【07.19-07.25】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【03.30-04.05】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【03.30-04.05】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-以史为鉴-可以知兴替.md",
+      "type": "source_basis_todo",
+      "message": "第94行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2018【9.24-9.29】-“ETF拯救世界”-微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第35行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2022-08-31-weibo-2022年08月“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2022-08-31-weibo-2022年08月“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【08.19-08.25】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【08.19-08.25】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【10.14-10.20】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【12.02-12.08】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【01.21-01.27】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【04.13-04.19】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【04.13-04.19】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-哈迪斯之顶.md",
+      "type": "source_basis_todo",
+      "message": "第79行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-2016-继续感恩.md",
+      "type": "source_basis_todo",
+      "message": "第136行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2018【10.29-11.04】-“ETF拯救世界”-微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第35行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2018【12.10-12.16】-“ETF拯救世界”-微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第35行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-反鸡汤随笔-2018-年-2-月-9-日.md",
+      "type": "source_basis_todo",
+      "message": "第141行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-没有股神-只有长跑赢家.md",
+      "type": "source_basis_todo",
+      "message": "第118行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【07.15-07.21】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【07.15-07.21】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-时点配置.md",
+      "type": "source_basis_todo",
+      "message": "第82行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【04.20-04.26】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【04.20-04.26】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【06.22-06.28】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【06.22-06.28】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【07.01-07.07】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-让我心静如水的一张表格.md",
+      "type": "source_basis_todo",
+      "message": "第111行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-暗黑之夜下半场已然开启-但光明就在那里-不远不近.md",
+      "type": "source_basis_todo",
+      "message": "第112行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-09-12-weibo-2020【08.03-08.09】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-09-12-weibo-2020【08.03-08.09】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【02.24-03.01】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-最大的利好和利空.md",
+      "type": "source_basis_todo",
+      "message": "第86行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【09.23-09.29】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【09.23-09.29】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-全球股票市场历史估值与回报率分析.md",
+      "type": "source_basis_todo",
+      "message": "第61行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-04-05-weibo-2021【03.29-04.04】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-在-a-股赔钱其实是很奇怪的一件事.md",
+      "type": "source_basis_todo",
+      "message": "第61行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-十年收益-低估值-中等估值-高估值投资的结果.md",
+      "type": "source_basis_todo",
+      "message": "第118行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-本周全市场-pe-数据解读-成功投资必备的四个素质.md",
+      "type": "source_basis_todo",
+      "message": "第80行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-【11.18-11.24】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第33行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【05.06-05.12】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2018【10.15-10.21】-“ETF拯救世界”-微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第35行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-weibo-2017年11月“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【02.03-02.09】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-另一个角度看估值.md",
+      "type": "source_basis_todo",
+      "message": "第99行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-09-12-weibo-2020【08.31-09.06】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-09-12-weibo-2020【08.31-09.06】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-投资的节奏.md",
+      "type": "source_basis_todo",
+      "message": "第91行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【05.25-05.31】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【05.25-05.31】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-08-24-weibo-2021【08.16-08.22】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-20-年-估值图上从未见过如此一幕.md",
+      "type": "source_basis_todo",
+      "message": "第89行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【01.28-02.03】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-a-股大底近在眼前.md",
+      "type": "source_basis_todo",
+      "message": "第77行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-04-12-weibo-2021【04.05-04.11】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-投资分级-a-宁拿-25-收益哭-也不在万点牛市笑.md",
+      "type": "source_basis_todo",
+      "message": "第71行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-沙盘推演-ipo-重启的影响.md",
+      "type": "source_basis_todo",
+      "message": "第136行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-03-23-weibo-2021【03.15-03.21】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【08.26-09.01】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【05.18-05.24】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【05.18-05.24】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2018【12.17-12.23】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-05-10-weibo-2021【05.03-05.09】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【01.13-01.19】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-有价值的东西总是不引人注意-我们就是没耐心.md",
+      "type": "source_basis_todo",
+      "message": "第106行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-中证-tmt-成分股-ttm-pe-一览.md",
+      "type": "source_basis_todo",
+      "message": "第68行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-统一回复一些分级-a-的问题-请各位网友周知.md",
+      "type": "source_basis_todo",
+      "message": "第81行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-天天找主力-其实你就是主力好吗.md",
+      "type": "source_basis_todo",
+      "message": "第88行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【04.22-04.28】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-14-weibo-2020【06.29-07.05】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-14-weibo-2020【06.29-07.05】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-技术还是价值并不重要-重要的是纪律和耐心.md",
+      "type": "source_basis_todo",
+      "message": "第117行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-09-12-weibo-2020【08.24-08.30】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-09-12-weibo-2020【08.24-08.30】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-08-17-weibo-2021【08.09-08.15】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【03.11-03.17】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-11-02-weibo-2020【10.26-11.01】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-11-02-weibo-2020【10.26-11.01】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【09.16-09.22】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【09.16-09.22】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-weibo-2017年9月“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-凑热闹说两句双降对-a-类的影响以及后期策略.md",
+      "type": "source_basis_todo",
+      "message": "第83行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【03.04-03.10】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019-2020【12.30-01.05】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-02-22-weibo-2021【02.08-02.14】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-干货-如何从相关性的角度选指数.md",
+      "type": "source_basis_todo",
+      "message": "第108行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【07.29-08.04】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-分级战役进入完美收官阶段-着手准备下一场硬仗.md",
+      "type": "source_basis_todo",
+      "message": "第146行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【03.09-03.15】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【03.09-03.15】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【07.08-07.14】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-2015-etf-投资计划的过去-现在和未来.md",
+      "type": "source_basis_todo",
+      "message": "第133行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/README.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: updated"
+    },
+    {
+      "file": "wiki/sources/README.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: created"
+    },
+    {
+      "file": "wiki/sources/README.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: tags"
+    },
+    {
+      "file": "wiki/sources/README.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: source_refs"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-重组-a-第三口肉吃到.md",
+      "type": "source_basis_todo",
+      "message": "第89行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-09-12-weibo-2020【07.13-07.19】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-09-12-weibo-2020【07.13-07.19】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【02.11-02.17】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-11-09-weibo-2020【11.02-11.08】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2018【10.08-10.14】-“ETF拯救世界”-微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第35行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【12.23-12.29】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-09-12-weibo-2020【07.20-07.26】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-09-12-weibo-2020【07.20-07.26】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-09-12-weibo-2020【07.27-08.02】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-09-12-weibo-2020【07.27-08.02】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-05-31-weibo-2021【05.24-05.30】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2018【11.12-11.18】-“ETF拯救世界”-微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第35行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2018【12.24-12.31】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【03.02-03.08】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-03-01-weibo-2021【02.22-02.28】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-2015-年-5-6-月-聪明钱在干什么.md",
+      "type": "source_basis_todo",
+      "message": "第83行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-06-14-weibo-2021【06.07-06.13】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【08.12-08.18】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【04.15-04.21】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【06.03-06.09】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-06-23-weibo-2021【06.14-06.20】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-01-12-weibo-2021【01.04-01.10】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-01-12-weibo-2021【01.04-01.10】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【01.06-01.12】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-12-23-weibo-2020【12.14-12.20】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2022-08-02-weibo-2022年07月“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2022-08-02-weibo-2022年07月“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【05.13-05.19】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-证券市场里的两种人.md",
+      "type": "source_basis_todo",
+      "message": "第87行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-再说散户的投资原则.md",
+      "type": "source_basis_todo",
+      "message": "第106行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-03-08-weibo-2021【03.01-03.07】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【05.20-05.26】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2022-10-22-weibo-2022年09月“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2018【12.03-12.09】-“ETF拯救世界”-微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第35行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【06.15-06.21】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【06.15-06.21】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【06.24-06.30】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【12.16-12.22】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-看图说话-明天能买了吗-经网友提醒增加行业.md",
+      "type": "source_basis_todo",
+      "message": "第74行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-05-17-weibo-2021【05.10-05.16】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【10.28-11.03】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-感恩-2015.md",
+      "type": "source_basis_todo",
+      "message": "第157行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-08-31-weibo-2021【08.23-08.29】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-2000-点说仓位.md",
+      "type": "source_basis_todo",
+      "message": "第106行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-12-15-weibo-2020【12.07-12.13】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-12-15-weibo-2020【12.07-12.13】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-更加谨慎.md",
+      "type": "source_basis_todo",
+      "message": "第90行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-12-07-weibo-2020【11.30-12.06】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-07-12-weibo-2021【07.05-07.11】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-再说-etf-资产配置.md",
+      "type": "source_basis_todo",
+      "message": "第89行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【08.05-08.11】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-09-12-weibo-2020【08.10-08.16】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-09-12-weibo-2020【08.10-08.16】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-12-01-weibo-2021年11月“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-看图算命.md",
+      "type": "source_basis_todo",
+      "message": "第74行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-08-10-weibo-2021【08.02-08.08】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【02.25-03.03】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-05-05-weibo-2021【04.26-05.02】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-09-12-weibo-2020【08.17-08.23】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-09-12-weibo-2020【08.17-08.23】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-情绪和资金.md",
+      "type": "source_basis_todo",
+      "message": "第105行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【04.06-04.12】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【04.06-04.12】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-02-01-weibo-2021【01.25-01.31】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-02-22-weibo-2021【02.15-02.21】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【03.25-03.31】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【01.07-01.13】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【01.07-01.13】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-对比股票-投资-etf-的好处是什么.md",
+      "type": "source_basis_todo",
+      "message": "第76行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-06-30-weibo-2021【06.21-06.27】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-市场当然是有效的.md",
+      "type": "source_basis_todo",
+      "message": "第84行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-11-18-weibo-2020【11.09-11.15】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-11-18-weibo-2020【11.09-11.15】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【02.10-02.16】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-鸡汤-贪字的二重含义.md",
+      "type": "source_basis_todo",
+      "message": "第119行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【06.01-06.07】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【06.01-06.07】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-这是个好指数.md",
+      "type": "source_basis_todo",
+      "message": "第61行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【02.17-02.23】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【07.22-07.28】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-珍惜.md",
+      "type": "source_basis_todo",
+      "message": "第76行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【12.09-12.15】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-10-27-weibo-2020【10.19-10.25】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【11.25-12.01】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-11-29-weibo-2020【11.16-11.22】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【05.27-06.02】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-从战争的角度思考指数投资.md",
+      "type": "source_basis_todo",
+      "message": "第89行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-再看养老指数.md",
+      "type": "source_basis_todo",
+      "message": "第76行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【05.04-05.10】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【05.04-05.10】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【04.01-04.07】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-再见-我喜欢的球球-2018-年-7-月-7-日.md",
+      "type": "source_basis_todo",
+      "message": "第117行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-09-12-weibo-2020【09.07-09.13】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-09-12-weibo-2020【09.07-09.13】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-etf-拯救世界的干货合集.md",
+      "type": "source_basis_todo",
+      "message": "第123行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【05.11-05.17】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2020【05.11-05.17】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-下阶段布局的重点.md",
+      "type": "source_basis_todo",
+      "message": "第99行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-关于早间家庭收入讨论的结语.md",
+      "type": "source_basis_todo",
+      "message": "第65行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-投资-独立思维很重要.md",
+      "type": "source_basis_todo",
+      "message": "第80行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-14-weibo-【07.06-07.12】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第33行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-14-weibo-【07.06-07.12】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第37行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2018【10.22-10.28】-“ETF拯救世界”-微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第35行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-09-24-weibo-2020【09.14-09.20】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-09-24-weibo-2020【09.14-09.20】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【01.01-01.06】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【10.21-10.27】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【10.21-10.27】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第38行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-05-24-weibo-2021【05.17-05.23】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【04.29-05.05】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【01.14-01.20】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-09-06-weibo-2021【08.30-09.05】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-小人求全-君子求缺.md",
+      "type": "source_basis_todo",
+      "message": "第98行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【09.02-09.08】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-01-19-weibo-2021【01.11-01.17】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-07-04-weibo-2019【03.18-03.24】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-07-19-weibo-2021【07.12-07.18】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-04-26-weibo-2021【04.19-04.25】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2021-06-09-weibo-2021【05.31-06.06】“ETF拯救世界”微博精选.md",
+      "type": "source_basis_todo",
+      "message": "第34行存在'待补充'"
+    },
+    {
+      "file": "wiki/sources/2020-06-20-从中证-500-的历史收益率看-低买-的重要性.md",
+      "type": "source_basis_todo",
+      "message": "第129行存在'待补充'"
+    },
+    {
+      "file": "wiki/topics/qdii-investing.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Overview"
+    },
+    {
+      "file": "wiki/topics/qdii-investing.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Current Understanding"
+    },
+    {
+      "file": "wiki/topics/qdii-investing.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Key Questions"
+    },
+    {
+      "file": "wiki/topics/qdii-investing.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Competing Views"
+    },
+    {
+      "file": "wiki/topics/qdii-investing.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Related Entities"
+    },
+    {
+      "file": "wiki/topics/qdii-investing.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Related Pages"
+    },
+    {
+      "file": "wiki/topics/qdii-investing.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Source Basis"
+    },
+    {
+      "file": "wiki/topics/sector-investing.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Overview"
+    },
+    {
+      "file": "wiki/topics/sector-investing.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Current Understanding"
+    },
+    {
+      "file": "wiki/topics/sector-investing.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Key Questions"
+    },
+    {
+      "file": "wiki/topics/sector-investing.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Competing Views"
+    },
+    {
+      "file": "wiki/topics/sector-investing.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Related Entities"
+    },
+    {
+      "file": "wiki/topics/sector-investing.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Related Pages"
+    },
+    {
+      "file": "wiki/topics/sector-investing.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Source Basis"
+    },
+    {
+      "file": "wiki/topics/bond-investing.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Overview"
+    },
+    {
+      "file": "wiki/topics/bond-investing.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Current Understanding"
+    },
+    {
+      "file": "wiki/topics/bond-investing.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Key Questions"
+    },
+    {
+      "file": "wiki/topics/bond-investing.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Competing Views"
+    },
+    {
+      "file": "wiki/topics/bond-investing.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Related Entities"
+    },
+    {
+      "file": "wiki/topics/bond-investing.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Related Pages"
+    },
+    {
+      "file": "wiki/topics/bond-investing.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Source Basis"
+    },
+    {
+      "file": "wiki/topics/README.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: updated"
+    },
+    {
+      "file": "wiki/topics/README.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: created"
+    },
+    {
+      "file": "wiki/topics/README.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: tags"
+    },
+    {
+      "file": "wiki/topics/README.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: source_refs"
+    },
+    {
+      "file": "wiki/entities/jianlajiguanjun.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/plan-s.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/plan-s.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/plan-s.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/plan-s.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/csi-500.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/csi-500.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/csi-500.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/csi-500.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/charlie-munger.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/charlie-munger.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/charlie-munger.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Key Facts"
+    },
+    {
+      "file": "wiki/entities/charlie-munger.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/charlie-munger.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/charlie-munger.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Source Basis"
+    },
+    {
+      "file": "wiki/entities/tencent.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/tencent.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/tencent.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Key Facts"
+    },
+    {
+      "file": "wiki/entities/tencent.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/tencent.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/tencent.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Source Basis"
+    },
+    {
+      "file": "wiki/entities/changying-plan.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/changying-plan.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/changying-plan.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/changying-plan.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/oil-gas.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/oil-gas.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/oil-gas.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/oil-gas.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/etf-saver.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/etf-saver.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/etf-saver.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/etf-saver.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/haitian-flavouring.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/haitian-flavouring.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/haitian-flavouring.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Key Facts"
+    },
+    {
+      "file": "wiki/entities/haitian-flavouring.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/haitian-flavouring.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/haitian-flavouring.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Source Basis"
+    },
+    {
+      "file": "wiki/entities/xueqiu.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/xueqiu.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/xueqiu.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/xueqiu.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/chinext.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/chinext.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/chinext.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/chinext.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/fengshengshuiqi.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/fengshengshuiqi.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/fengshengshuiqi.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/fengshengshuiqi.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/sse-composite.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/sse-composite.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/sse-composite.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/sse-composite.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/meta.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/meta.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/meta.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Key Facts"
+    },
+    {
+      "file": "wiki/entities/meta.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/meta.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/meta.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Source Basis"
+    },
+    {
+      "file": "wiki/entities/benjamin-graham.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/benjamin-graham.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/benjamin-graham.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Key Facts"
+    },
+    {
+      "file": "wiki/entities/benjamin-graham.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/benjamin-graham.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/benjamin-graham.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Source Basis"
+    },
+    {
+      "file": "wiki/entities/shen-qian.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/shen-qian.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/shen-qian.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/shen-qian.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/changjiang-power.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/changjiang-power.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/changjiang-power.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Key Facts"
+    },
+    {
+      "file": "wiki/entities/changjiang-power.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/changjiang-power.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/changjiang-power.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Source Basis"
+    },
+    {
+      "file": "wiki/entities/csi-300.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/csi-300.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/csi-300.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/csi-300.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/huabao-oil-gas.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/huabao-oil-gas.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/huabao-oil-gas.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/huabao-oil-gas.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/plan-150.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/plan-150.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/plan-150.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/plan-150.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/README.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: updated"
+    },
+    {
+      "file": "wiki/entities/README.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: created"
+    },
+    {
+      "file": "wiki/entities/README.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: tags"
+    },
+    {
+      "file": "wiki/entities/README.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: source_refs"
+    },
+    {
+      "file": "wiki/entities/hsi.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/hsi.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/hsi.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/hsi.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/walter-schloss.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/walter-schloss.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/walter-schloss.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/walter-schloss.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/buyi-shusheng.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/buyi-shusheng.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/buyi-shusheng.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/buyi-shusheng.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/meng-yan.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/meng-yan.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/meng-yan.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/meng-yan.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/gz-300.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/gz-300.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/gz-300.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/gz-300.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/structured-fund-a.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/structured-fund-a.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/structured-fund-a.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/structured-fund-a.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/chinaetfs.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/chinaetfs.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/chinaetfs.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/chinaetfs.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/xingquan-herun.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/xingquan-herun.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/xingquan-herun.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/xingquan-herun.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/dahua.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/dahua.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/dahua.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Key Facts"
+    },
+    {
+      "file": "wiki/entities/dahua.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/dahua.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/dahua.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Source Basis"
+    },
+    {
+      "file": "wiki/entities/warren-buffett.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/warren-buffett.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/warren-buffett.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/warren-buffett.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/etf-plan.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/etf-plan.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/etf-plan.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/etf-plan.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/qieman.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/qieman.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/qieman.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/qieman.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/diamond-bottom.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/diamond-bottom.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/diamond-bottom.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/diamond-bottom.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/sse-50.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/sse-50.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/sse-50.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/sse-50.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/e-da.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/zz-500.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/zz-500.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/zz-500.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/zz-500.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/meituan.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Identity"
+    },
+    {
+      "file": "wiki/entities/meituan.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Summary"
+    },
+    {
+      "file": "wiki/entities/meituan.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Key Facts"
+    },
+    {
+      "file": "wiki/entities/meituan.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Relationships"
+    },
+    {
+      "file": "wiki/entities/meituan.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Open Questions"
+    },
+    {
+      "file": "wiki/entities/meituan.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Source Basis"
+    },
+    {
+      "file": "wiki/syntheses/bull-bear-psychology.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Scope"
+    },
+    {
+      "file": "wiki/syntheses/bull-bear-psychology.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Synthesis"
+    },
+    {
+      "file": "wiki/syntheses/bull-bear-psychology.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Evidence"
+    },
+    {
+      "file": "wiki/syntheses/bull-bear-psychology.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Tensions And Gaps"
+    },
+    {
+      "file": "wiki/syntheses/bull-bear-psychology.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Next Investigation"
+    },
+    {
+      "file": "wiki/syntheses/investment-system-overview.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Scope"
+    },
+    {
+      "file": "wiki/syntheses/investment-system-overview.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Synthesis"
+    },
+    {
+      "file": "wiki/syntheses/investment-system-overview.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Evidence"
+    },
+    {
+      "file": "wiki/syntheses/investment-system-overview.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Tensions And Gaps"
+    },
+    {
+      "file": "wiki/syntheses/investment-system-overview.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Next Investigation"
+    },
+    {
+      "file": "wiki/syntheses/index-investing-mastery.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Scope"
+    },
+    {
+      "file": "wiki/syntheses/index-investing-mastery.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Synthesis"
+    },
+    {
+      "file": "wiki/syntheses/index-investing-mastery.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Evidence"
+    },
+    {
+      "file": "wiki/syntheses/index-investing-mastery.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Tensions And Gaps"
+    },
+    {
+      "file": "wiki/syntheses/index-investing-mastery.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Next Investigation"
+    },
+    {
+      "file": "wiki/syntheses/README.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: updated"
+    },
+    {
+      "file": "wiki/syntheses/README.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: created"
+    },
+    {
+      "file": "wiki/syntheses/README.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: tags"
+    },
+    {
+      "file": "wiki/syntheses/README.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: source_refs"
+    },
+    {
+      "file": "wiki/syntheses/global-asset-allocation.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Scope"
+    },
+    {
+      "file": "wiki/syntheses/global-asset-allocation.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Synthesis"
+    },
+    {
+      "file": "wiki/syntheses/global-asset-allocation.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Evidence"
+    },
+    {
+      "file": "wiki/syntheses/global-asset-allocation.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Tensions And Gaps"
+    },
+    {
+      "file": "wiki/syntheses/global-asset-allocation.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Next Investigation"
+    },
+    {
+      "file": "wiki/syntheses/a-share-tools.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Scope"
+    },
+    {
+      "file": "wiki/syntheses/a-share-tools.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Synthesis"
+    },
+    {
+      "file": "wiki/syntheses/a-share-tools.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Evidence"
+    },
+    {
+      "file": "wiki/syntheses/a-share-tools.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Tensions And Gaps"
+    },
+    {
+      "file": "wiki/syntheses/a-share-tools.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Next Investigation"
+    },
+    {
+      "file": "wiki/syntheses/investment-system-guide.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Scope"
+    },
+    {
+      "file": "wiki/syntheses/investment-system-guide.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Synthesis"
+    },
+    {
+      "file": "wiki/syntheses/investment-system-guide.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Evidence"
+    },
+    {
+      "file": "wiki/syntheses/investment-system-guide.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Tensions And Gaps"
+    },
+    {
+      "file": "wiki/syntheses/investment-system-guide.md",
+      "type": "missing_section",
+      "message": "缺少标准章节: Next Investigation"
+    },
+    {
+      "file": "wiki/glossaries/README.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: updated"
+    },
+    {
+      "file": "wiki/glossaries/README.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: created"
+    },
+    {
+      "file": "wiki/glossaries/README.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: tags"
+    },
+    {
+      "file": "wiki/glossaries/README.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: source_refs"
+    },
+    {
+      "file": "wiki/indexes/topics-index.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: tags"
+    },
+    {
+      "file": "wiki/indexes/topics-index.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: source_refs"
+    },
+    {
+      "file": "wiki/indexes/glossaries-index.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: tags"
+    },
+    {
+      "file": "wiki/indexes/glossaries-index.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: source_refs"
+    },
+    {
+      "file": "wiki/indexes/entities-index.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: tags"
+    },
+    {
+      "file": "wiki/indexes/entities-index.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: source_refs"
+    },
+    {
+      "file": "wiki/indexes/syntheses-index.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: tags"
+    },
+    {
+      "file": "wiki/indexes/syntheses-index.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: source_refs"
+    },
+    {
+      "file": "wiki/indexes/index.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: updated"
+    },
+    {
+      "file": "wiki/indexes/index.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: created"
+    },
+    {
+      "file": "wiki/indexes/index.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: tags"
+    },
+    {
+      "file": "wiki/indexes/index.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: source_refs"
+    },
+    {
+      "file": "wiki/indexes/sources-index.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: tags"
+    },
+    {
+      "file": "wiki/indexes/sources-index.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: source_refs"
+    },
+    {
+      "file": "wiki/indexes/queries-index.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: updated"
+    },
+    {
+      "file": "wiki/indexes/queries-index.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: created"
+    },
+    {
+      "file": "wiki/indexes/queries-index.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: tags"
+    },
+    {
+      "file": "wiki/indexes/queries-index.md",
+      "type": "frontmatter_missing_field",
+      "message": "缺少必需字段: source_refs"
+    },
+    {
+      "file": "wiki/templates/entity-template.md",
+      "type": "frontmatter_empty_title",
+      "message": "字段 'title' 为空"
+    },
+    {
+      "file": "wiki/templates/topic-template.md",
+      "type": "frontmatter_empty_title",
+      "message": "字段 'title' 为空"
+    },
+    {
+      "file": "wiki/templates/source-template.md",
+      "type": "frontmatter_empty_title",
+      "message": "字段 'title' 为空"
+    },
+    {
+      "file": "wiki/templates/source-template.md",
+      "type": "source_basis_todo",
+      "message": "第54行存在'待补充'"
+    },
+    {
+      "file": "wiki/templates/synthesis-template.md",
+      "type": "frontmatter_empty_title",
+      "message": "字段 'title' 为空"
+    },
+    {
+      "file": "wiki/templates/synthesis-template.md",
+      "type": "source_basis_todo",
+      "message": "第39行存在'待补充'"
+    },
+    {
+      "file": "wiki/templates/query-template.md",
+      "type": "frontmatter_empty_title",
+      "message": "字段 'title' 为空"
+    },
+    {
+      "file": "wiki/templates/glossary-template.md",
+      "type": "frontmatter_empty_title",
+      "message": "字段 'title' 为空"
+    },
+    {
+      "file": "wiki/templates/timeline-template.md",
+      "type": "frontmatter_empty_title",
+      "message": "字段 'title' 为空"
+    }
+  ],
+  "file_results": {
+    "wiki/sources/2020-06-20-a-股是个聚宝盆.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第96行存在'待补充'",
+        "line": 96
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2020【01.20-02.02】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-12-28-weibo-2020【12.21-12.27】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-低买高卖-好策略才是真王道.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第85行存在'待补充'",
+        "line": 85
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【02.18-02.24】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-10-13-weibo-2020【09.28-10.11】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【10.07-10.13】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2018【11.26-12.02】-“ETF拯救世界”-微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第35行存在'待补充'",
+        "line": 35
+      }
+    ],
+    "wiki/sources/2020-06-20-你是美羊羊还是灰太狼.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第168行存在'待补充'",
+        "line": 168
+      }
+    ],
+    "wiki/sources/2020-09-28-weibo-2020【09.21-09.27】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2018年8月“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2021-01-26-weibo-2021【01.18-01.24】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-06-20-关于黄金投资.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第105行存在'待补充'",
+        "line": 105
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2020【04.27-05.03】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2021-03-30-weibo-2021【03.22-03.28】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【11.11-11.17】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2021-01-05-weibo-2020【12.28-01.03】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2020【03.16-03.22】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2021-02-08-weibo-2021【02.01-02.07】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-10-19-weibo-2020【10.12-10.18】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2020【06.08-06.14】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【06.17-06.23】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2021-08-02-weibo-2021【07.26-08.01】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【06.10-06.16】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-再来一个数据-真的蛮拼的.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第49行存在'待补充'",
+        "line": 49
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【09.09-09.15】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【11.04-11.10】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-指数投资并不只是上证或者沪深-300-而是更广阔的世界.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第104行存在'待补充'",
+        "line": 104
+      }
+    ],
+    "wiki/sources/2020-12-02-weibo-2020【11.23-11.29】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【04.08-04.14】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-我们正在创造历史-图解-201506-估值.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第112行存在'待补充'",
+        "line": 112
+      }
+    ],
+    "wiki/sources/2021-07-05-weibo-2021【06.28-07.04】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2020【03.23-03.29】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-06-20-噪音太多.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第107行存在'待补充'",
+        "line": 107
+      }
+    ],
+    "wiki/sources/2021-04-19-weibo-2021【04.12-04.18】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2021-07-28-weibo-2021【07.19-07.25】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2020【03.30-04.05】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-06-20-以史为鉴-可以知兴替.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第94行存在'待补充'",
+        "line": 94
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2018【9.24-9.29】-“ETF拯救世界”-微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第35行存在'待补充'",
+        "line": 35
+      }
+    ],
+    "wiki/sources/2022-08-31-weibo-2022年08月“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【08.19-08.25】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【10.14-10.20】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【12.02-12.08】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【01.21-01.27】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2020【04.13-04.19】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-06-20-哈迪斯之顶.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第79行存在'待补充'",
+        "line": 79
+      }
+    ],
+    "wiki/sources/2020-06-20-2016-继续感恩.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第136行存在'待补充'",
+        "line": 136
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2018【10.29-11.04】-“ETF拯救世界”-微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第35行存在'待补充'",
+        "line": 35
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2018【12.10-12.16】-“ETF拯救世界”-微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第35行存在'待补充'",
+        "line": 35
+      }
+    ],
+    "wiki/sources/2020-06-20-反鸡汤随笔-2018-年-2-月-9-日.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第141行存在'待补充'",
+        "line": 141
+      }
+    ],
+    "wiki/sources/2020-06-20-没有股神-只有长跑赢家.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第118行存在'待补充'",
+        "line": 118
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【07.15-07.21】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-06-20-时点配置.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第82行存在'待补充'",
+        "line": 82
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2020【04.20-04.26】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2020【06.22-06.28】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【07.01-07.07】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-让我心静如水的一张表格.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第111行存在'待补充'",
+        "line": 111
+      }
+    ],
+    "wiki/sources/2020-06-20-暗黑之夜下半场已然开启-但光明就在那里-不远不近.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第112行存在'待补充'",
+        "line": 112
+      }
+    ],
+    "wiki/sources/2020-09-12-weibo-2020【08.03-08.09】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2020【02.24-03.01】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-最大的利好和利空.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第86行存在'待补充'",
+        "line": 86
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【09.23-09.29】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-06-20-全球股票市场历史估值与回报率分析.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第61行存在'待补充'",
+        "line": 61
+      }
+    ],
+    "wiki/sources/2021-04-05-weibo-2021【03.29-04.04】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-在-a-股赔钱其实是很奇怪的一件事.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第61行存在'待补充'",
+        "line": 61
+      }
+    ],
+    "wiki/sources/2020-06-20-十年收益-低估值-中等估值-高估值投资的结果.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第118行存在'待补充'",
+        "line": 118
+      }
+    ],
+    "wiki/sources/2020-06-20-本周全市场-pe-数据解读-成功投资必备的四个素质.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第80行存在'待补充'",
+        "line": 80
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-【11.18-11.24】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第33行存在'待补充'",
+        "line": 33
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【05.06-05.12】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2018【10.15-10.21】-“ETF拯救世界”-微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第35行存在'待补充'",
+        "line": 35
+      }
+    ],
+    "wiki/sources/2020-06-20-weibo-2017年11月“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2020【02.03-02.09】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-另一个角度看估值.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第99行存在'待补充'",
+        "line": 99
+      }
+    ],
+    "wiki/sources/2020-09-12-weibo-2020【08.31-09.06】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-06-20-投资的节奏.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第91行存在'待补充'",
+        "line": 91
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2020【05.25-05.31】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2021-08-24-weibo-2021【08.16-08.22】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-20-年-估值图上从未见过如此一幕.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第89行存在'待补充'",
+        "line": 89
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【01.28-02.03】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-a-股大底近在眼前.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第77行存在'待补充'",
+        "line": 77
+      }
+    ],
+    "wiki/sources/2021-04-12-weibo-2021【04.05-04.11】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-投资分级-a-宁拿-25-收益哭-也不在万点牛市笑.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第71行存在'待补充'",
+        "line": 71
+      }
+    ],
+    "wiki/sources/2020-06-20-沙盘推演-ipo-重启的影响.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第136行存在'待补充'",
+        "line": 136
+      }
+    ],
+    "wiki/sources/2021-03-23-weibo-2021【03.15-03.21】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【08.26-09.01】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2020【05.18-05.24】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2018【12.17-12.23】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2021-05-10-weibo-2021【05.03-05.09】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2020【01.13-01.19】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-有价值的东西总是不引人注意-我们就是没耐心.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第106行存在'待补充'",
+        "line": 106
+      }
+    ],
+    "wiki/sources/2020-06-20-中证-tmt-成分股-ttm-pe-一览.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第68行存在'待补充'",
+        "line": 68
+      }
+    ],
+    "wiki/sources/2020-06-20-统一回复一些分级-a-的问题-请各位网友周知.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第81行存在'待补充'",
+        "line": 81
+      }
+    ],
+    "wiki/sources/2020-06-20-天天找主力-其实你就是主力好吗.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第88行存在'待补充'",
+        "line": 88
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【04.22-04.28】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-14-weibo-2020【06.29-07.05】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-06-20-技术还是价值并不重要-重要的是纪律和耐心.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第117行存在'待补充'",
+        "line": 117
+      }
+    ],
+    "wiki/sources/2020-09-12-weibo-2020【08.24-08.30】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2021-08-17-weibo-2021【08.09-08.15】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【03.11-03.17】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-11-02-weibo-2020【10.26-11.01】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【09.16-09.22】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-06-20-weibo-2017年9月“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-凑热闹说两句双降对-a-类的影响以及后期策略.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第83行存在'待补充'",
+        "line": 83
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【03.04-03.10】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019-2020【12.30-01.05】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2021-02-22-weibo-2021【02.08-02.14】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-干货-如何从相关性的角度选指数.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第108行存在'待补充'",
+        "line": 108
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【07.29-08.04】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-分级战役进入完美收官阶段-着手准备下一场硬仗.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第146行存在'待补充'",
+        "line": 146
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2020【03.09-03.15】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【07.08-07.14】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-2015-etf-投资计划的过去-现在和未来.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第133行存在'待补充'",
+        "line": 133
+      }
+    ],
+    "wiki/sources/README.md": [
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: updated"
+      },
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: created"
+      },
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: tags"
+      },
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: source_refs"
+      }
+    ],
+    "wiki/sources/2020-06-20-重组-a-第三口肉吃到.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第89行存在'待补充'",
+        "line": 89
+      }
+    ],
+    "wiki/sources/2020-09-12-weibo-2020【07.13-07.19】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【02.11-02.17】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-11-09-weibo-2020【11.02-11.08】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2018【10.08-10.14】-“ETF拯救世界”-微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第35行存在'待补充'",
+        "line": 35
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【12.23-12.29】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-09-12-weibo-2020【07.20-07.26】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-09-12-weibo-2020【07.27-08.02】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2021-05-31-weibo-2021【05.24-05.30】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2018【11.12-11.18】-“ETF拯救世界”-微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第35行存在'待补充'",
+        "line": 35
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2018【12.24-12.31】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2020【03.02-03.08】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2021-03-01-weibo-2021【02.22-02.28】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-2015-年-5-6-月-聪明钱在干什么.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第83行存在'待补充'",
+        "line": 83
+      }
+    ],
+    "wiki/sources/2021-06-14-weibo-2021【06.07-06.13】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【08.12-08.18】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【04.15-04.21】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【06.03-06.09】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2021-06-23-weibo-2021【06.14-06.20】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2021-01-12-weibo-2021【01.04-01.10】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2020【01.06-01.12】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-12-23-weibo-2020【12.14-12.20】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2022-08-02-weibo-2022年07月“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【05.13-05.19】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-证券市场里的两种人.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第87行存在'待补充'",
+        "line": 87
+      }
+    ],
+    "wiki/sources/2020-06-20-再说散户的投资原则.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第106行存在'待补充'",
+        "line": 106
+      }
+    ],
+    "wiki/sources/2021-03-08-weibo-2021【03.01-03.07】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【05.20-05.26】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2022-10-22-weibo-2022年09月“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2018【12.03-12.09】-“ETF拯救世界”-微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第35行存在'待补充'",
+        "line": 35
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2020【06.15-06.21】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【06.24-06.30】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【12.16-12.22】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-看图说话-明天能买了吗-经网友提醒增加行业.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第74行存在'待补充'",
+        "line": 74
+      }
+    ],
+    "wiki/sources/2021-05-17-weibo-2021【05.10-05.16】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【10.28-11.03】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-感恩-2015.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第157行存在'待补充'",
+        "line": 157
+      }
+    ],
+    "wiki/sources/2021-08-31-weibo-2021【08.23-08.29】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-2000-点说仓位.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第106行存在'待补充'",
+        "line": 106
+      }
+    ],
+    "wiki/sources/2020-12-15-weibo-2020【12.07-12.13】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-06-20-更加谨慎.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第90行存在'待补充'",
+        "line": 90
+      }
+    ],
+    "wiki/sources/2020-12-07-weibo-2020【11.30-12.06】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2021-07-12-weibo-2021【07.05-07.11】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-再说-etf-资产配置.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第89行存在'待补充'",
+        "line": 89
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【08.05-08.11】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-09-12-weibo-2020【08.10-08.16】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2021-12-01-weibo-2021年11月“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-看图算命.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第74行存在'待补充'",
+        "line": 74
+      }
+    ],
+    "wiki/sources/2021-08-10-weibo-2021【08.02-08.08】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【02.25-03.03】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2021-05-05-weibo-2021【04.26-05.02】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-09-12-weibo-2020【08.17-08.23】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-06-20-情绪和资金.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第105行存在'待补充'",
+        "line": 105
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2020【04.06-04.12】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2021-02-01-weibo-2021【01.25-01.31】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2021-02-22-weibo-2021【02.15-02.21】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【03.25-03.31】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【01.07-01.13】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-06-20-对比股票-投资-etf-的好处是什么.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第76行存在'待补充'",
+        "line": 76
+      }
+    ],
+    "wiki/sources/2021-06-30-weibo-2021【06.21-06.27】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-市场当然是有效的.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第84行存在'待补充'",
+        "line": 84
+      }
+    ],
+    "wiki/sources/2020-11-18-weibo-2020【11.09-11.15】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2020【02.10-02.16】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-鸡汤-贪字的二重含义.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第119行存在'待补充'",
+        "line": 119
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2020【06.01-06.07】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-06-20-这是个好指数.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第61行存在'待补充'",
+        "line": 61
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2020【02.17-02.23】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【07.22-07.28】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-珍惜.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第76行存在'待补充'",
+        "line": 76
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【12.09-12.15】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-10-27-weibo-2020【10.19-10.25】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【11.25-12.01】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-11-29-weibo-2020【11.16-11.22】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【05.27-06.02】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-从战争的角度思考指数投资.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第89行存在'待补充'",
+        "line": 89
+      }
+    ],
+    "wiki/sources/2020-06-20-再看养老指数.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第76行存在'待补充'",
+        "line": 76
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2020【05.04-05.10】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【04.01-04.07】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-再见-我喜欢的球球-2018-年-7-月-7-日.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第117行存在'待补充'",
+        "line": 117
+      }
+    ],
+    "wiki/sources/2020-09-12-weibo-2020【09.07-09.13】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-06-20-etf-拯救世界的干货合集.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第123行存在'待补充'",
+        "line": 123
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2020【05.11-05.17】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-06-20-下阶段布局的重点.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第99行存在'待补充'",
+        "line": 99
+      }
+    ],
+    "wiki/sources/2020-06-20-关于早间家庭收入讨论的结语.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第65行存在'待补充'",
+        "line": 65
+      }
+    ],
+    "wiki/sources/2020-06-20-投资-独立思维很重要.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第80行存在'待补充'",
+        "line": 80
+      }
+    ],
+    "wiki/sources/2020-07-14-weibo-【07.06-07.12】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第33行存在'待补充'",
+        "line": 33
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第37行存在'待补充'",
+        "line": 37
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2018【10.22-10.28】-“ETF拯救世界”-微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第35行存在'待补充'",
+        "line": 35
+      }
+    ],
+    "wiki/sources/2020-09-24-weibo-2020【09.14-09.20】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【01.01-01.06】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【10.21-10.27】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第38行存在'待补充'",
+        "line": 38
+      }
+    ],
+    "wiki/sources/2021-05-24-weibo-2021【05.17-05.23】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【04.29-05.05】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【01.14-01.20】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2021-09-06-weibo-2021【08.30-09.05】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-小人求全-君子求缺.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第98行存在'待补充'",
+        "line": 98
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【09.02-09.08】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2021-01-19-weibo-2021【01.11-01.17】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-07-04-weibo-2019【03.18-03.24】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2021-07-19-weibo-2021【07.12-07.18】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2021-04-26-weibo-2021【04.19-04.25】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2021-06-09-weibo-2021【05.31-06.06】“ETF拯救世界”微博精选.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第34行存在'待补充'",
+        "line": 34
+      }
+    ],
+    "wiki/sources/2020-06-20-从中证-500-的历史收益率看-低买-的重要性.md": [
+      {
+        "type": "source_basis_todo",
+        "message": "第129行存在'待补充'",
+        "line": 129
+      }
+    ],
+    "wiki/topics/qdii-investing.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Overview"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Current Understanding"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Key Questions"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Competing Views"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Related Entities"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Related Pages"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Source Basis"
+      }
+    ],
+    "wiki/topics/sector-investing.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Overview"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Current Understanding"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Key Questions"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Competing Views"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Related Entities"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Related Pages"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Source Basis"
+      }
+    ],
+    "wiki/topics/bond-investing.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Overview"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Current Understanding"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Key Questions"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Competing Views"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Related Entities"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Related Pages"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Source Basis"
+      }
+    ],
+    "wiki/topics/README.md": [
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: updated"
+      },
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: created"
+      },
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: tags"
+      },
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: source_refs"
+      }
+    ],
+    "wiki/entities/jianlajiguanjun.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/plan-s.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/csi-500.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/charlie-munger.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Key Facts"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Source Basis"
+      }
+    ],
+    "wiki/entities/tencent.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Key Facts"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Source Basis"
+      }
+    ],
+    "wiki/entities/changying-plan.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/oil-gas.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/etf-saver.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/haitian-flavouring.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Key Facts"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Source Basis"
+      }
+    ],
+    "wiki/entities/xueqiu.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/chinext.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/fengshengshuiqi.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/sse-composite.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/meta.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Key Facts"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Source Basis"
+      }
+    ],
+    "wiki/entities/benjamin-graham.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Key Facts"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Source Basis"
+      }
+    ],
+    "wiki/entities/shen-qian.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/changjiang-power.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Key Facts"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Source Basis"
+      }
+    ],
+    "wiki/entities/csi-300.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/huabao-oil-gas.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/plan-150.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/README.md": [
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: updated"
+      },
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: created"
+      },
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: tags"
+      },
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: source_refs"
+      }
+    ],
+    "wiki/entities/hsi.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/walter-schloss.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/buyi-shusheng.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/meng-yan.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/gz-300.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/structured-fund-a.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/chinaetfs.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/xingquan-herun.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/dahua.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Key Facts"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Source Basis"
+      }
+    ],
+    "wiki/entities/warren-buffett.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/etf-plan.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/qieman.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/diamond-bottom.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/sse-50.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/e-da.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/zz-500.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      }
+    ],
+    "wiki/entities/meituan.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Identity"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Summary"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Key Facts"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Relationships"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Open Questions"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Source Basis"
+      }
+    ],
+    "wiki/syntheses/bull-bear-psychology.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Scope"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Synthesis"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Evidence"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Tensions And Gaps"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Next Investigation"
+      }
+    ],
+    "wiki/syntheses/investment-system-overview.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Scope"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Synthesis"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Evidence"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Tensions And Gaps"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Next Investigation"
+      }
+    ],
+    "wiki/syntheses/index-investing-mastery.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Scope"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Synthesis"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Evidence"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Tensions And Gaps"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Next Investigation"
+      }
+    ],
+    "wiki/syntheses/README.md": [
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: updated"
+      },
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: created"
+      },
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: tags"
+      },
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: source_refs"
+      }
+    ],
+    "wiki/syntheses/global-asset-allocation.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Scope"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Synthesis"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Evidence"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Tensions And Gaps"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Next Investigation"
+      }
+    ],
+    "wiki/syntheses/a-share-tools.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Scope"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Synthesis"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Evidence"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Tensions And Gaps"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Next Investigation"
+      }
+    ],
+    "wiki/syntheses/investment-system-guide.md": [
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Scope"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Synthesis"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Evidence"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Tensions And Gaps"
+      },
+      {
+        "type": "missing_section",
+        "message": "缺少标准章节: Next Investigation"
+      }
+    ],
+    "wiki/glossaries/README.md": [
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: updated"
+      },
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: created"
+      },
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: tags"
+      },
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: source_refs"
+      }
+    ],
+    "wiki/indexes/topics-index.md": [
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: tags"
+      },
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: source_refs"
+      }
+    ],
+    "wiki/indexes/glossaries-index.md": [
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: tags"
+      },
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: source_refs"
+      }
+    ],
+    "wiki/indexes/entities-index.md": [
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: tags"
+      },
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: source_refs"
+      }
+    ],
+    "wiki/indexes/syntheses-index.md": [
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: tags"
+      },
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: source_refs"
+      }
+    ],
+    "wiki/indexes/index.md": [
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: updated"
+      },
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: created"
+      },
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: tags"
+      },
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: source_refs"
+      }
+    ],
+    "wiki/indexes/sources-index.md": [
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: tags"
+      },
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: source_refs"
+      }
+    ],
+    "wiki/indexes/queries-index.md": [
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: updated"
+      },
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: created"
+      },
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: tags"
+      },
+      {
+        "type": "frontmatter_missing_field",
+        "message": "缺少必需字段: source_refs"
+      }
+    ],
+    "wiki/templates/entity-template.md": [
+      {
+        "type": "frontmatter_empty_title",
+        "message": "字段 'title' 为空"
+      }
+    ],
+    "wiki/templates/topic-template.md": [
+      {
+        "type": "frontmatter_empty_title",
+        "message": "字段 'title' 为空"
+      }
+    ],
+    "wiki/templates/source-template.md": [
+      {
+        "type": "frontmatter_empty_title",
+        "message": "字段 'title' 为空"
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第54行存在'待补充'",
+        "line": 54
+      }
+    ],
+    "wiki/templates/synthesis-template.md": [
+      {
+        "type": "frontmatter_empty_title",
+        "message": "字段 'title' 为空"
+      },
+      {
+        "type": "source_basis_todo",
+        "message": "第39行存在'待补充'",
+        "line": 39
+      }
+    ],
+    "wiki/templates/query-template.md": [
+      {
+        "type": "frontmatter_empty_title",
+        "message": "字段 'title' 为空"
+      }
+    ],
+    "wiki/templates/glossary-template.md": [
+      {
+        "type": "frontmatter_empty_title",
+        "message": "字段 'title' 为空"
+      }
+    ],
+    "wiki/templates/timeline-template.md": [
+      {
+        "type": "frontmatter_empty_title",
+        "message": "字段 'title' 为空"
+      }
+    ]
+  }
+}

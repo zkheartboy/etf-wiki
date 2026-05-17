@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-05-13 12:28:20",
+  "total_files": 2893,
+  "before": {
+    "compiled": 2778,
+    "uncompiled": 115,
+    "rate": 96.02
+  },
+  "after": {
+    "compiled": 2891,
+    "uncompiled": 2,
+    "rate": 99.93
+  },
+  "stats": {
+    "core_view_issues": 2,
+    "summary_issues": 115,
+    "wikilink_issues": 0,
+    "core_view_fixed": 1,
+    "summary_fixed": 114,
+    "wikilink_fixed": 0,
+    "personal_essays": 0,
+    "failed": 0,
+    "failures": []
+  }
+}

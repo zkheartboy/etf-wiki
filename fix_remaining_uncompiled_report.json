@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-05-13 12:22:04",
+  "stats": {
+    "total_scanned": 2893,
+    "core_view_issues": 50,
+    "wikilink_issues": 643,
+    "summary_issues": 58,
+    "core_view_fixed": 50,
+    "wikilink_fixed": 643,
+    "summary_fixed": 15,
+    "failed": 0,
+    "skipped": 2216,
+    "failures": [],
+    "personal_essays": 11
+  }
+}

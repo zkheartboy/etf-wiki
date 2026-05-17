@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-05-13 07:53:34",
+  "stats": {
+    "total_scanned": 2893,
+    "need_fix": 329,
+    "success": 319,
+    "failed": 0,
+    "skipped_no_raw": 10,
+    "skipped_no_raw_content": 0,
+    "failures": [
+      {
+        "file": "2005-07-06-人生-i.md",
+        "reason": "raw_not_found: /sessions/6a01db8f27777dd587dfce34/workspace/raw/articles/E大网易博客/2005-07-06_人生"
+      },
+      {
+        "file": "2007-04-30-4月输了-5月新起点.md",
+        "reason": "raw_not_found: /sessions/6a01db8f27777dd587dfce34/workspace/raw/articles/E大网易博客/2007-04-30_4月输了"
+      },
+      {
+        "file": "2017-11-03-etf-worldview.md",
+        "reason": "no_raw_path"
+      },
+      {
+        "file": "2019-09-03-干货-不可不读的精华文章-三.md",
+        "reason": "no_raw_path"
+      },
+      {
+        "file": "2020-06-20-1st-day.md",
+        "reason": "raw_not_found: /sessions/6a01db8f27777dd587dfce34/workspace/raw/articles/E大网易博客/2020-06-20_1st"
+      },
+      {
+        "file": "2020-06-20-2nd-day.md",
+        "reason": "raw_not_found: /sessions/6a01db8f27777dd587dfce34/workspace/raw/articles/E大网易博客/2020-06-20_2nd"
+      },
+      {
+        "file": "2020-06-20-3rd-day.md",
+        "reason": "raw_not_found: /sessions/6a01db8f27777dd587dfce34/workspace/raw/articles/E大网易博客/2020-06-20_3rd"
+      },
+      {
+        "file": "2020-06-20-da-shi-say.md",
+        "reason": "raw_not_found: /sessions/6a01db8f27777dd587dfce34/workspace/raw/articles/E大网易博客/2020-06-20_da"
+      },
+      {
+        "file": "2020-06-20-晚安2010-修罗的2010纪念册.md",
+        "reason": "raw_not_found: /sessions/6a01db8f27777dd587dfce34/workspace/raw/articles/E大网易博客/2020-06-20_晚安，2010"
+      },
+      {
+        "file": "README.md",
+        "reason": "no_raw_path"
+      }
+    ]
+  }
+}
