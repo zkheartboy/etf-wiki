@@ -22,6 +22,7 @@ updated: 2026-05-11
 | syntheses/global-asset-allocation | 全球资产配置实战手册 | active |
 | syntheses/index-investing-mastery | 指数投资从入门到精通 | active |
 | syntheses/investment-system-overview | 投资体系概览 | active |
+| syntheses/e-da-investment-strategy-review | E大投资策略综述：穿越牛熊的指数投资体系 | active |
 
 ## 使用说明
 
